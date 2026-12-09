@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "make",
+      "type": "shell",
+      "command": "mingw32-make",
+      "options": { "cwd": "${fileDirname}\\.." },
+      "problemMatcher": ["$gcc"],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "make clean",
+      "type": "shell",
+      "command": "mingw32-make clean",
+      "options": { "cwd": "${fileDirname}\\.." },
+      "problemMatcher": []
+    },
+    {
+      "label": "C/C++: gcc.exe build active file",
+      "type": "cppbuild",
+      "command": "gcc.exe",
+      "args": [
+        "-fdiagnostics-color=always",
+        "-g",
+        "${file}",
+        "alea.c",
+        "a_faire.c",
+        "carte.c",
+        "partie.c",
+        "scores.c",
+        "serpent.c",
+        "types.c",
+        "-o",
+        "${fileDirname}\\${fileBasenameNoExtension}.exe"
+      ],
+      "options": { "cwd": "${fileDirname}" },
+      "problemMatcher": ["$gcc"],
+      "group": "build"
+    }
+  ]
+}
